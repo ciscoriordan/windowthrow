@@ -1,0 +1,82 @@
+{
+  "fill" : "automatic",
+  "groups" : [
+    {
+      "blur-material" : null,
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name" : "08-Bottom-Right-Controls.svg",
+          "name" : "Bottom Right Controls"
+        },
+        {
+          "glass" : true,
+          "image-name" : "07-Bottom-Left-Controls.svg",
+          "name" : "Bottom Left Controls"
+        },
+        {
+          "glass" : true,
+          "image-name" : "06-Top-Right-Controls.svg",
+          "name" : "Top Right Controls"
+        },
+        {
+          "glass" : true,
+          "image-name" : "05-Top-Left-Controls.svg",
+          "name" : "Top Left Controls"
+        }
+      ],
+      "name" : "Window Controls",
+      "refractivity" : {
+        "depth" : 0,
+        "enabled" : false,
+        "strength" : 0.5
+      },
+      "shadow" : {
+        "kind" : "none",
+        "opacity" : 0.5
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0
+      }
+    },
+    {
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name" : "04-Bottom-Right-Window.svg",
+          "name" : "Bottom Right Window"
+        },
+        {
+          "glass" : true,
+          "image-name" : "03-Bottom-Left-Window.svg",
+          "name" : "Bottom Left Window"
+        },
+        {
+          "glass" : true,
+          "image-name" : "02-Top-Right-Window.svg",
+          "name" : "Top Right Window"
+        },
+        {
+          "glass" : true,
+          "image-name" : "01-Top-Left-Window.svg",
+          "name" : "Top Left Window"
+        }
+      ],
+      "name" : "Windows",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.2
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : "shared"
+  }
+}

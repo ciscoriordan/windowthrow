@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Move and resize Mac windows with trackpad gestures, keyboard shortcuts, or dragging. WindowThrow requires macOS 26 or later.">
+  <meta name="theme-color" content="#fff">
+  <title>WindowThrow — Drag, swipe, or use a shortcut on Mac</title>
+  <link rel="icon" href="assets/mosaic-icon.png">
+  <link rel="stylesheet" href="style.css?v=23">
+</head>
+<body>
+  <header class="shell site-header">
+    <a class="brand" href="./" aria-label="WindowThrow home">
+      <img class="brand-icon" src="assets/mosaic-icon.png" width="40" height="40" alt="">
+      <img class="brand-wordmark" src="assets/windowthrow-wordmark.svg" width="600" height="100" alt="">
+    </a>
+  </header>
+
+  <main>
+    <section class="shell intro" aria-labelledby="home-title">
+      <div class="pitch">
+        <h1 id="home-title">Window management via <span>touchpad swipe</span> <em>or</em> dragging <em>or</em> <span>keyboard shortcut</span></h1>
+        <p class="intro-copy">Use whatever’s handy. You can get the same layout with your mouse, trackpad, or keyboard.</p>
+        <a class="direct-download" href="https://github.com/ciscoriordan/windowthrow/releases/latest">
+          <img src="assets/mosaic-icon.png" width="34" height="34" alt="">
+          <span>Download WindowThrow</span>
+        </a>
+        <p class="availability">Free and open source · Requires macOS 26 or later.</p>
+      </div>
+      <div class="hero-laptop" aria-hidden="true">
+        <div class="hero-device">
+          <div class="desk">
+            <div class="desk-screen">
+              <span class="desk-notch"><i></i></span>
+              <div class="desk-menu">
+                <div class="desk-app-menu">
+                  <!-- Apple’s navigation mark, cropped to its artwork bounds. -->
+                  <svg class="desk-apple" viewBox="0 12 14 17">
+                    <path d="m13.0729 17.6825a3.61 3.61 0 0 0 -1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1 -1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1 -1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0 -.031-.32 3.5686 3.5686 0 0 0 -2.3445 1.2084 3.4629 3.4629 0 0 0 -.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z"/>
+                  </svg>
+                  <strong>TextEdit</strong>
+                  <span>File</span><span>Edit</span><span>Format</span><span>Window</span><span>Help</span>
+                </div>
+                <div class="desk-status">
+                  <span class="desk-wifi"><i></i><i></i><i></i></span>
+                  <span class="desk-battery"></span>
+                  <span class="desk-clock">9:41 AM</span>
+                </div>
+              </div>
+              <div class="desk-work">
+                <div class="hero-window">
+                  <div class="titlebar"><span class="lights"><i></i><i></i><i></i></span><span>TextEdit</span></div>
+                  <div class="sample-content">
+                    <span class="sample-heading">Plan the week</span>
+                    <div class="ink line-lg"></div><div class="ink line-md"></div><div class="ink line-sm"></div>
+                  </div>
+                  <span class="hero-cursor"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="laptop-deck">
+            <svg class="keyboard-symbols" aria-hidden="true" width="0" height="0">
+              <symbol id="key-brightness" viewBox="0 0 16 16">
+                <circle cx="8" cy="8" r="2.5"/><path d="M8 1.5v1.6m0 9.8v1.6M1.5 8h1.6m9.8 0h1.6M3.4 3.4l1.1 1.1m7 7 1.1 1.1m0-9.2-1.1 1.1m-7 7-1.1 1.1"/>
+              </symbol>
+              <symbol id="key-mission-control" viewBox="0 0 16 16">
+                <rect x="1.5" y="3" width="7" height="4" rx=".6"/><rect x="1.5" y="9.2" width="7" height="3.8" rx=".6"/><rect x="10.7" y="3" width="3.8" height="10" rx=".6"/>
+              </symbol>
+              <symbol id="key-search" viewBox="0 0 16 16">
+                <circle cx="6.8" cy="6.8" r="4.2"/><path d="m10 10 3.4 3.4"/>
+              </symbol>
+              <symbol id="key-dictation" viewBox="0 0 16 16">
+                <rect x="6.2" y="2" width="3.6" height="7.4" rx="1.8"/><path d="M4.5 7v.8a3.5 3.5 0 0 0 7 0V7M8 11.3V14m-2 0h4"/>
+              </symbol>
+              <symbol id="key-focus" viewBox="0 0 16 16">
+                <path d="M12.9 10.2a5.4 5.4 0 0 1-7.1-7.1 5.5 5.5 0 1 0 7.1 7.1Z"/>
+              </symbol>
+              <symbol id="key-rewind" viewBox="0 0 16 16">
+                <path d="m7.8 4.2-5.5 3.8 5.5 3.8zm5.9 0-5.5 3.8 5.5 3.8z"/>
+              </symbol>
+              <symbol id="key-play-pause" viewBox="0 0 16 16">
+                <path d="M2.2 4.2v7.6L8 8zm8.1.2v7.2m2.6-7.2v7.2"/>
+              </symbol>
+              <symbol id="key-fast-forward" viewBox="0 0 16 16">
+                <path d="M2.3 4.2v7.6L7.8 8zm5.9 0v7.6L13.7 8z"/>
+              </symbol>
+              <symbol id="key-speaker" viewBox="0 0 16 16">
+                <path d="M2.1 6.4h2.4l3-2.5v8.2l-3-2.5H2.1z"/>
+              </symbol>
+              <symbol id="key-mute" viewBox="0 0 16 16">
+                <use href="#key-speaker"/><path d="m10 6.2 3.5 3.6m0-3.6L10 9.8"/>
+              </symbol>
+              <symbol id="key-quieter" viewBox="0 0 16 16">
+                <use href="#key-speaker"/><path d="M9.7 6.4a2.5 2.5 0 0 1 0 3.2"/>
+              </symbol>
+              <symbol id="key-louder" viewBox="0 0 16 16">
+                <use href="#key-speaker"/><path d="M9.7 6.4a2.5 2.5 0 0 1 0 3.2m1.7-5.4a5.5 5.5 0 0 1 0 7.6"/>
+              </symbol>
+              <symbol id="key-globe" viewBox="0 0 16 16">
+                <circle cx="8" cy="8" r="5.8"/><ellipse cx="8" cy="8" rx="2.7" ry="5.8"/><path d="M2.2 8h11.6M3.3 5h9.4m-9.4 6h9.4"/>
+              </symbol>
+            </svg>
+            <div class="keyboard-deck">
+              <div class="hero-keyboard">
+                <div class="keyboard-row keyboard-function">
+                  <kbd class="key-escape key-legend-left">esc</kbd>
+                  <kbd><svg class="key-icon key-icon-small"><use href="#key-brightness"/></svg>F1</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-brightness"/></svg>F2</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-mission-control"/></svg>F3</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-search"/></svg>F4</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-dictation"/></svg>F5</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-focus"/></svg>F6</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-rewind"/></svg>F7</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-play-pause"/></svg>F8</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-fast-forward"/></svg>F9</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-mute"/></svg>F10</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-quieter"/></svg>F11</kbd>
+                  <kbd><svg class="key-icon"><use href="#key-louder"/></svg>F12</kbd>
+                  <kbd class="key-touch-id"></kbd>
+                </div>
+                <div class="keyboard-row keyboard-numbers">
+                  <kbd><small>~</small>&#96;</kbd><kbd><small>!</small>1</kbd><kbd><small>@</small>2</kbd><kbd><small>#</small>3</kbd>
+                  <kbd><small>$</small>4</kbd><kbd><small>%</small>5</kbd><kbd><small>^</small>6</kbd><kbd><small>&amp;</small>7</kbd>
+                  <kbd><small>*</small>8</kbd><kbd><small>(</small>9</kbd><kbd><small>)</small>0</kbd>
+                  <kbd><small>_</small>-</kbd><kbd><small>+</small>=</kbd><kbd class="key-delete key-legend-right">⌫</kbd>
+                </div>
+                <div class="keyboard-row">
+                  <kbd class="key-tab key-legend-left">⇥</kbd><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>T</kbd><kbd>Y</kbd>
+                  <kbd>U</kbd><kbd>I</kbd><kbd>O</kbd><kbd>P</kbd><kbd><small>{</small>[</kbd><kbd><small>}</small>]</kbd><kbd><small>|</small>&#92;</kbd>
+                </div>
+                <div class="keyboard-row">
+                  <kbd class="key-caps key-legend-left">⇪</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><kbd class="key-home">F</kbd><kbd>G</kbd><kbd>H</kbd>
+                  <kbd class="key-home">J</kbd><kbd>K</kbd><kbd>L</kbd><kbd><small>:</small>;</kbd><kbd><small>&quot;</small>'</kbd><kbd class="key-return key-legend-right">↩</kbd>
+                </div>
+                <div class="keyboard-row">
+                  <kbd class="key-shift key-legend-left">⇧</kbd><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd><kbd>N</kbd>
+                  <kbd>M</kbd><kbd><small>&lt;</small>,</kbd><kbd><small>&gt;</small>.</kbd><kbd><small>?</small>/</kbd><kbd class="key-shift key-legend-right">⇧</kbd>
+                </div>
+                <div class="keyboard-row keyboard-bottom">
+                  <kbd class="key-fn"><svg class="key-icon"><use href="#key-globe"/></svg>fn</kbd>
+                  <kbd class="keyboard-modifier key-legend-left"><small>⌃</small>control</kbd>
+                  <kbd class="keyboard-modifier key-legend-left"><small>⌥</small>option</kbd>
+                  <kbd class="key-command key-legend-left"><small>⌘</small>command</kbd><kbd class="keyboard-space"></kbd>
+                  <kbd class="key-command key-legend-right"><small>⌘</small>command</kbd><kbd class="key-legend-right"><small>⌥</small>option</kbd>
+                  <div class="keyboard-arrows">
+                    <kbd class="keyboard-left">◂</kbd><kbd class="keyboard-up">▴</kbd><kbd class="keyboard-down">▾</kbd><kbd class="keyboard-right">▸</kbd>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-trackpad">
+              <span class="trackpad-direction"></span>
+              <div class="trackpad-swipe">
+                <span class="trackpad-contact"></span><span class="trackpad-contact"></span><span class="trackpad-contact"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-captions">
+          <span class="hero-drag-caption">Drag the title bar</span>
+          <span class="hero-swipe-caption">⌥ Option + three-finger swipe</span>
+          <span class="hero-keyboard-caption">⌃ Control + ⌥ Option + ← or →</span>
+          <span class="hero-still-caption">Drag, swipe, or use a shortcut</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell input-section" id="trackpad" aria-labelledby="trackpad-title">
+      <div class="input-copy">
+        <h2 id="trackpad-title">Trackpad Gestures</h2>
+        <p>Start with the suggested swipes. In Settings, assign your own swipes, taps, pinches, and spreads, and choose the finger count and modifiers for each.</p>
+      </div>
+      <div class="input-examples">
+        <h3>Hold <kbd><span aria-hidden="true">⌥</span> Option</kbd> and Swipe with Three Fingers</h3>
+        <dl class="examples">
+          <div><dt><span class="swipe-arrow" aria-hidden="true">←</span>Swipe left</dt><dd>Tile left</dd></div>
+          <div><dt><span class="swipe-arrow" aria-hidden="true">→</span>Swipe right</dt><dd>Tile right</dd></div>
+          <div><dt><span class="swipe-arrow" aria-hidden="true">↑</span>Swipe up</dt><dd>Fill display</dd></div>
+          <div><dt><span class="swipe-arrow" aria-hidden="true">↓</span>Swipe down</dt><dd>Undo</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="shell input-section" id="keyboard" aria-labelledby="keyboard-title">
+      <div class="input-copy">
+        <h2 id="keyboard-title">Keyboard Shortcuts</h2>
+        <p>Add suggested shortcuts or record your own. WindowThrow shows each shortcut on a keyboard and flags conflicts as you set it up.</p>
+      </div>
+      <div class="input-examples">
+        <h3>Suggested Keyboard Shortcuts</h3>
+        <dl class="examples">
+          <div>
+            <dt><span class="sr-only">Control, Option, Left Arrow</span><span class="key-chord" aria-hidden="true"><kbd>⌃ Control</kbd><kbd>⌥ Option</kbd><kbd>←</kbd></span></dt>
+            <dd>Tile left</dd>
+          </div>
+          <div>
+            <dt><span class="sr-only">Control, Option, Right Arrow</span><span class="key-chord" aria-hidden="true"><kbd>⌃ Control</kbd><kbd>⌥ Option</kbd><kbd>→</kbd></span></dt>
+            <dd>Tile right</dd>
+          </div>
+          <div>
+            <dt><span class="sr-only">Control, Option, Up Arrow</span><span class="key-chord" aria-hidden="true"><kbd>⌃ Control</kbd><kbd>⌥ Option</kbd><kbd>↑</kbd></span></dt>
+            <dd>Fill display</dd>
+          </div>
+          <div>
+            <dt><span class="sr-only">Control, Option, Z</span><span class="key-chord" aria-hidden="true"><kbd>⌃ Control</kbd><kbd>⌥ Option</kbd><kbd>Z</kbd></span></dt>
+            <dd>Undo</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+    <section class="shell input-section" aria-labelledby="drag-title">
+      <div class="input-copy">
+        <h2 id="drag-title">Drag to Snap</h2>
+        <p>Enable drag-to-snap in WindowThrow’s Layout settings. Drag a window by its title bar to an edge or corner, then release when the preview shows the placement you want.</p>
+      </div>
+      <div class="input-examples">
+        <h3>On a Landscape Display</h3>
+        <dl class="examples">
+          <div><dt>Left or right edge</dt><dd>Tile to that half</dd></div>
+          <div><dt>Any corner</dt><dd>Tile to that quarter</dd></div>
+          <div><dt>Top edge</dt><dd>Fill display</dd></div>
+          <div><dt>Along the bottom edge</dt><dd>Tile to a third or two-thirds</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <a class="brand" href="./" aria-label="WindowThrow home">
+      <img class="brand-icon" src="assets/mosaic-icon.png" width="40" height="40" alt="">
+      <img class="brand-wordmark" src="assets/windowthrow-wordmark.svg" width="600" height="100" alt="">
+    </a>
+    <nav aria-label="WindowThrow information">
+      <a href="https://github.com/ciscoriordan/windowthrow">GitHub</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>
