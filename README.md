@@ -68,6 +68,8 @@ The script builds the current commit for Apple silicon and Intel, signs and nota
 
 GitHub Pages builds `main:/docs`. Preview locally with `python3 -m http.server --directory docs`. The custom domain is `windowthrow.com`.
 
+After publishing a release, update the `direct-download` link and filename in `docs/index.html` to match the new ZIP asset. Check that the homepage downloads the signed app directly.
+
 The site uses a white background and self-hosts the Instrument Sans Latin web font and its SIL Open Font License in `docs/assets/`. [Instrument Sans source](https://github.com/Instrument/instrument-sans)
 
 The homepage links to the latest GitHub Release. The download button’s highlight sweep follows the system’s Reduce Motion setting.

@@ -25,7 +25,20 @@ p { line-height: 1.55; }
 
 .shell { width: min(100% - 4rem, 76rem); margin-inline: auto; }
 .site-header, .footer, .footer nav, .brand { display: flex; align-items: center; }
-.site-header { min-height: 4.75rem; border-bottom: 1px solid var(--line); }
+.site-header { justify-content: space-between; flex-wrap: wrap; gap: .5rem; min-height: 4.75rem; border-bottom: 1px solid var(--line); }
+.github-star {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.75rem;
+  padding: .5rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  font-size: .95rem;
+  font-weight: 600;
+}
+.github-star:hover { background: var(--key); }
+.github-star:is(:hover, :focus-visible) svg { fill: #ffcf56; }
 .footer { justify-content: space-between; gap: .75rem; min-height: 6rem; border-top: 1px solid var(--line); }
 .footer nav { flex-wrap: wrap; gap: clamp(.7rem, 3vw, 2.3rem); }
 .site-header a, .footer a { text-decoration: none; }
@@ -650,6 +663,8 @@ kbd {
   .pitch h1 span { white-space: normal; }
 }
 @media (max-width: 410px) {
+  .site-header .brand-wordmark { width: min(8rem, 32vw); }
+  .github-star { gap: .3rem; padding-inline: .55rem; font-size: .875rem; }
   .footer { gap: .5rem; }
   .footer nav { gap: .65rem; font-size: .9rem; }
   .brand-icon { width: 2rem; height: 2rem; }
